@@ -34,4 +34,4 @@ Backend-focused Software Engineer specializing in C# and .NET. I also build mobi
 ![Android Studio](https://img.shields.io/badge/-Android%20Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white)
 ![Claude](https://img.shields.io/badge/-Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 
-[![Rubén Saavedra Prado's GitHub stats](https://github-readme-stats.vercel.app/api?username=rubone&show_icons=true&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Rubén Saavedra Prado's GitHub stats](https://github-stats-extended.vercel.app/api?username=rubone&show_icons=true&theme=dark&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
